@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sell Your Book"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Book Name -->
+    <EditText
+        android:id="@+id/bookName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Book Name"
+        android:inputType="text"
+        android:padding="12dp"/>
+
+    <!-- Price -->
+    <EditText
+        android:id="@+id/bookPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Price"
+        android:inputType="number"
+        android:minHeight="48dp"
+        android:padding="12dp"/>
+
+    <!-- Condition Spinner -->
+    <Spinner
+        android:id="@+id/bookCondition"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <!-- Sell Button -->
+    <Button
+        android:id="@+id/sellButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sell Book"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>

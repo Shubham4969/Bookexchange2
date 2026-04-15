@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "400492595059",
+    "project_id": "bookexchangeapp-9d3dc",
+    "storage_bucket": "bookexchangeapp-9d3dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400492595059:android:1fcecf570d09d98ebc2706",
+        "android_client_info": {
+          "package_name": "com.example.bookexchange"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsiMLDFwzqVDfBFJ_yd3Y6X3mpZyXOBfI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

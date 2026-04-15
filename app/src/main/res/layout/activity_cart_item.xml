@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/totalAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total: ₹0"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#000"/>
+
+        <Spinner
+            android:id="@+id/paymentType"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+
+        <!-- UPI -->
+        <LinearLayout
+            android:id="@+id/upiLayout"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/upiId"
+                android:hint="Enter UPI ID"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+
+            <EditText
+                android:id="@+id/upiPin"
+                android:hint="Enter UPI PIN"
+                android:inputType="numberPassword"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <!-- CARD -->
+        <LinearLayout
+            android:id="@+id/cardLayout"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/cardNumber"
+                android:hint="Card Number"
+                android:inputType="number"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+
+            <EditText
+                android:id="@+id/cvv"
+                android:hint="CVV"
+                android:inputType="numberPassword"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/address"
+            android:hint="Enter Address"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+
+        <EditText
+            android:id="@+id/phone"
+            android:hint="Enter Phone"
+            android:inputType="phone"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+
+        <Button
+            android:id="@+id/placeOrderBtn"
+            android:text="Place Order"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

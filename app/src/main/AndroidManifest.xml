@@ -23,7 +23,7 @@
             </intent-filter>
         </activity>
 
-        <!-- Account Screens -->
+        <activity android:name=".MainActivity" />
         <activity android:name=".AccountActivity" />
         <activity android:name=".PersonalDetailsActivity" />
 
